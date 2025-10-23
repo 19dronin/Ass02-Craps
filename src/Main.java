@@ -71,7 +71,6 @@ public class Main
             String ans = input.nextLine().trim().toLowerCase();
             playAgain = ans.startsWith("y");
             System.out.println();
-            System.out.print("");
         }
     }
 }
